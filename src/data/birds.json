@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "white-stork",
+    "namePl": "Bocian biały",
+    "nameEnglish": "White Stork",
+    "description": "Large wading bird with white plumage and black wing feathers. Famous for nesting on rooftops and poles across rural Poland.",
+    "habitat": "Wet meadows, marshes, farmland, and villages",
+    "size": "100–115 cm wingspan",
+    "presencePeriod": "migration",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciconia_ciconia_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "magpie",
+    "namePl": "Sroka",
+    "nameEnglish": "Eurasian Magpie",
+    "description": "Bold black-and-white corvid with a long tail. Highly intelligent and common in parks, gardens, and farmland.",
+    "habitat": "Woodland edges, parks, gardens, and open countryside",
+    "size": "52–60 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pica_pica_-_Lake_Kourna_-_Crete_-_Greece_0107_(28162787604).jpg?width=400"
+  },
+  {
+    "id": "blackbird",
+    "namePl": "Kos",
+    "nameEnglish": "Common Blackbird",
+    "description": "Males are all black with a yellow bill; females are brown. Known for its rich, melodic song at dawn and dusk.",
+    "habitat": "Gardens, parks, woodland, and hedgerows",
+    "size": "34–38 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common_Blackbird_(Turdus_merula)_male.jpg?width=400"
+  },
+  {
+    "id": "house-sparrow",
+    "namePl": "Wróbel domowy",
+    "nameEnglish": "House Sparrow",
+    "description": "Small, social bird closely associated with human settlements. Males have a grey cap and black bib.",
+    "habitat": "Urban areas, farms, and villages",
+    "size": "21–25 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Passer_domesticus_male_(1).jpg?width=400"
+  },
+  {
+    "id": "chaffinch",
+    "namePl": "Szczygieł",
+    "nameEnglish": "Common Chaffinch",
+    "description": "Colourful finch; males have a pink breast and blue-grey cap. One of the most common forest and garden birds.",
+    "habitat": "Deciduous and mixed woodland, parks, and gardens",
+    "size": "24–29 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fringilla_coelebs_-_Chaffinch_male.jpg?width=400"
+  },
+  {
+    "id": "great-tit",
+    "namePl": "Bogatka",
+    "nameEnglish": "Great Tit",
+    "description": "Large tit with a black head, white cheeks, and yellow underparts. Adaptable and frequent at garden feeders.",
+    "habitat": "Woodland, parks, gardens, and reedbeds",
+    "size": "24–26 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parus_major_-_Great_Tit.jpg?width=400"
+  },
+  {
+    "id": "blue-tit",
+    "namePl": "Sikora modra",
+    "nameEnglish": "Eurasian Blue Tit",
+    "description": "Small, acrobatic tit with blue cap and wings, yellow breast. Often hangs upside down on branches.",
+    "habitat": "Deciduous woodland, parks, and gardens",
+    "size": "18–20 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parus_caeruleus_(L)_Luc_Viatour.jpg?width=400"
+  },
+  {
+    "id": "tree-sparrow",
+    "namePl": "Mazurek",
+    "nameEnglish": "Eurasian Tree Sparrow",
+    "description": "Smaller than the house sparrow with a chestnut crown and black cheek spot. Favours rural areas.",
+    "habitat": "Farmland, orchards, and open countryside",
+    "size": "20–22 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tree_sparrow_(Passer_montanus)_male.jpg?width=400"
+  },
+  {
+    "id": "starling",
+    "namePl": "Szpak",
+    "nameEnglish": "Common Starling",
+    "description": "Dark, iridescent plumage with speckles in winter. Forms large, swirling flocks called murmurations.",
+    "habitat": "Farmland, urban areas, and open grassland",
+    "size": "37–42 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sturnus_vulgaris_1_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "jay",
+    "namePl": "Sójka",
+    "nameEnglish": "Eurasian Jay",
+    "description": "Colourful corvid with pinkish body, black moustache, and blue wing patch. Often heard before seen.",
+    "habitat": "Deciduous and mixed woodland",
+    "size": "52–58 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Garrulus_glandarius_1_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "raven",
+    "namePl": "Kruk",
+    "nameEnglish": "Common Raven",
+    "description": "The largest passerine in Poland with a deep croaking call and wedge-shaped tail.",
+    "habitat": "Forests, mountains, and remote countryside",
+    "size": "120–150 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus_corax_-_001.jpg?width=400"
+  },
+  {
+    "id": "hooded-crow",
+    "namePl": "Wrona siwa",
+    "nameEnglish": "Hooded Crow",
+    "description": "Grey body with black head, wings, and tail. Very adaptable and common in towns and countryside.",
+    "habitat": "Urban areas, farmland, and open country",
+    "size": "98–105 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus_cornix_-near_Lochnagar%2C_Scotland-8.jpg?width=400"
+  },
+  {
+    "id": "rook",
+    "namePl": "Gawron",
+    "nameEnglish": "Rook",
+    "description": "Black corvid with a bare grey-white face. Nests colonially in tall trees near farmland.",
+    "habitat": "Farmland, pastures, and village treetops",
+    "size": "81–99 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus_frugilegus_-Ham_Common-8.jpg?width=400"
+  },
+  {
+    "id": "barn-swallow",
+    "namePl": "Jaskółka",
+    "nameEnglish": "Barn Swallow",
+    "description": "Sleek aerial hunter with long forked tail and rufous underparts. Returns to Poland each spring.",
+    "habitat": "Open farmland, wetlands, and near buildings",
+    "size": "32–34 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hirundo_rustica_01.jpg?width=400"
+  },
+  {
+    "id": "common-swift",
+    "namePl": "Jerzyk",
+    "nameEnglish": "Common Swift",
+    "description": "Dark, sickle-winged master of the air that spends almost its entire life on the wing.",
+    "habitat": "Urban areas and above open country",
+    "size": "42–48 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Apus_apus_01.jpg?width=400"
+  },
+  {
+    "id": "green-woodpecker",
+    "namePl": "Dzięcioł zielony",
+    "nameEnglish": "European Green Woodpecker",
+    "description": "Green woodpecker with a red crown and loud laughing call. Feeds mainly on ants on the ground.",
+    "habitat": "Deciduous woodland, parks, and orchards",
+    "size": "40–42 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Picus_viridis_1_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "great-spotted-woodpecker",
+    "namePl": "Dzięcioł duży",
+    "nameEnglish": "Great Spotted Woodpecker",
+    "description": "Black and white woodpecker with red undertail. Drums on trees and visits garden feeders.",
+    "habitat": "Woodland, parks, and gardens",
+    "size": "34–39 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dendrocopos_major_-_Great_Spotted_Woodpecker.jpg?width=400"
+  },
+  {
+    "id": "middle-spotted-woodpecker",
+    "namePl": "Dzięcioł białogrzbiety",
+    "nameEnglish": "Middle Spotted Woodpecker",
+    "description": "Similar to the great spotted but with a red crown and no black shoulder patch.",
+    "habitat": "Old deciduous woodland, especially oak",
+    "size": "34–38 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Middle_Spotted_Woodpecker_(Dendrocopos_medius).jpg?width=400"
+  },
+  {
+    "id": "black-woodpecker",
+    "namePl": "Dzięcioł czarny",
+    "nameEnglish": "Black Woodpecker",
+    "description": "Large, all-black woodpecker with a red crown. Its loud drumming carries through forests.",
+    "habitat": "Mature coniferous and mixed forest",
+    "size": "67–73 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Black_Woodpecker_(Dryocopus_martius).jpg?width=400"
+  },
+  {
+    "id": "coal-tit",
+    "namePl": "Sikora rudogłowa",
+    "nameEnglish": "Coal Tit",
+    "description": "Small tit with black cap, white nape patch, and white cheeks. Active in coniferous woods.",
+    "habitat": "Coniferous and mixed woodland",
+    "size": "17–20 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Coal_tit_(Periparus_ater).jpg?width=400"
+  },
+  {
+    "id": "crested-tit",
+    "namePl": "Sikora czubata",
+    "nameEnglish": "Crested Tit",
+    "description": "Distinctive crest and black-and-white patterned head. A speciality of pine forests.",
+    "habitat": "Pine and mixed coniferous forest",
+    "size": "17–20 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lophophanes_cristatus_1_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "robin",
+    "namePl": "Rudzik",
+    "nameEnglish": "European Robin",
+    "description": "Small bird with an orange-red breast. Territorial and often approaches gardeners closely.",
+    "habitat": "Woodland, gardens, parks, and hedgerows",
+    "size": "20–22 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Erithacus_rubecula_with_cocked_head.jpg?width=400"
+  },
+  {
+    "id": "redstart",
+    "namePl": "Plesiówka",
+    "nameEnglish": "Common Redstart",
+    "description": "Male has a grey back, black face, and orange tail which it quivers. Summer visitor to open woodland.",
+    "habitat": "Open woodland, parks, and old orchards",
+    "size": "24–25 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common_Redstart_(Phoenicurus_phoenicurus)_male.jpg?width=400"
+  },
+  {
+    "id": "golden-oriole",
+    "namePl": "Wilga",
+    "nameEnglish": "Eurasian Golden Oriole",
+    "description": "Striking yellow-and-black male with a fluting whistle. Shy despite its bright colours.",
+    "habitat": "Deciduous forest edges and riverside trees",
+    "size": "44–47 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oriolus_oriolus_1.jpg?width=400"
+  },
+  {
+    "id": "white-wagtail",
+    "namePl": "Pliszka biała",
+    "nameEnglish": "White Wagtail",
+    "description": "Elegant black-and-white bird that bobs its tail constantly. Common near water and in towns.",
+    "habitat": "Riversides, wetlands, farmland, and urban areas",
+    "size": "25–30 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Motacilla_alba_alba.jpg?width=400"
+  },
+  {
+    "id": "grey-wagtail",
+    "namePl": "Pliszka szara",
+    "nameEnglish": "Grey Wagtail",
+    "description": "Slim wagtail with grey upperparts and bright yellow underparts. Favours fast-flowing streams.",
+    "habitat": "Rivers, streams, and wet meadows",
+    "size": "25–27 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Motacilla_cinerea_-_Grey_Wagtail.jpg?width=400"
+  },
+  {
+    "id": "whitethroat",
+    "namePl": "Pokrzewka",
+    "nameEnglish": "Common Whitethroat",
+    "description": "Brown warbler with a grey head and white throat. Performs a jerky song-flight in summer.",
+    "habitat": "Scrub, hedgerows, and rough grassland",
+    "size": "18–20 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common_Whitethroat_(Sylvia_communis)_male.jpg?width=400"
+  },
+  {
+    "id": "wren",
+    "namePl": "Strzyżyk",
+    "nameEnglish": "Eurasian Wren",
+    "description": "Tiny brown bird with an upright tail and surprisingly loud, trilling song.",
+    "habitat": "Dense undergrowth, woodland, gardens, and reedbeds",
+    "size": "13–17 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian_Wren_(Troglodytes_troglodytes).jpg?width=400"
+  },
+  {
+    "id": "dunnock",
+    "namePl": "Płomykówka",
+    "nameEnglish": "Dunnock",
+    "description": "Sparrow-sized, streaky brown bird that shuffles along hedgerow bottoms.",
+    "habitat": "Hedgerows, scrub, and woodland edges",
+    "size": "19–21 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Prunella_modularis_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "blackcap",
+    "namePl": "Kapturka",
+    "nameEnglish": "Eurasian Blackcap",
+    "description": "Warblers named for the male's black cap; females have a brown cap. Beautiful fluting song.",
+    "habitat": "Deciduous woodland, parks, and gardens",
+    "size": "20–23 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sylvia_atricapilla_male.jpg?width=400"
+  },
+  {
+    "id": "chiffchaff",
+    "namePl": "Pierwiosnek",
+    "nameEnglish": "Common Chiffchaff",
+    "description": "Small olive-brown warbler whose repetitive \"chiff-chaff\" song announces spring.",
+    "habitat": "Woodland, parks, and scrub",
+    "size": "16–20 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phylloscopus_collybita_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "willow-warbler",
+    "namePl": "Piecuszek",
+    "nameEnglish": "Willow Warbler",
+    "description": "Very similar to chiffchaff but with a descending, silvery song and paler legs.",
+    "habitat": "Woodland, scrub, and young forest",
+    "size": "17–20 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Willow_Warbler_(Phylloscopus_trochilus).jpg?width=400"
+  },
+  {
+    "id": "song-thrush",
+    "namePl": "Drozd śpiewak",
+    "nameEnglish": "Song Thrush",
+    "description": "Brown-backed thrush with spotted breast. Famous for smashing snails on stone anvils.",
+    "habitat": "Woodland, parks, and gardens",
+    "size": "33–35 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Song_Thrush_(Turdus_philomelos).jpg?width=400"
+  },
+  {
+    "id": "mistle-thrush",
+    "namePl": "Drozd północny",
+    "nameEnglish": "Mistle Thrush",
+    "description": "Large, pale thrush that sings from treetops even in winter. Defends berry trees fiercely.",
+    "habitat": "Open woodland, parks, and farmland",
+    "size": "45–48 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mistle_Thrush_(Turdus_viscivorus).jpg?width=400"
+  },
+  {
+    "id": "fieldfare",
+    "namePl": "Kwiczoł",
+    "nameEnglish": "Fieldfare",
+    "description": "Large thrush with grey head, chestnut back, and spotted breast. Arrives in flocks in autumn.",
+    "habitat": "Farmland, orchards, and open woodland",
+    "size": "39–42 cm wingspan",
+    "presencePeriod": "migration",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fieldfare_(Turdus_pilaris).jpg?width=400"
+  },
+  {
+    "id": "redwing",
+    "namePl": "Drozd śnieżny",
+    "nameEnglish": "Redwing",
+    "description": "Small thrush with a white eyebrow and rusty red flanks. Winter visitor from Scandinavia.",
+    "habitat": "Woodland, parks, and farmland with berries",
+    "size": "33–35 cm wingspan",
+    "presencePeriod": "migration",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Redwing_(Turdus_iliacus).jpg?width=400"
+  },
+  {
+    "id": "goshawk",
+    "namePl": "Jastrząb",
+    "nameEnglish": "Northern Goshawk",
+    "description": "Powerful forest hawk with broad wings and a long tail. A secretive but widespread predator.",
+    "habitat": "Large deciduous and coniferous forests",
+    "size": "93–105 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Accipiter_gentilis_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "sparrowhawk",
+    "namePl": "Krogulec",
+    "nameEnglish": "Eurasian Sparrowhawk",
+    "description": "Agile hawk that hunts small birds in gardens and woodland. Females much larger than males.",
+    "habitat": "Woodland, parks, and gardens",
+    "size": "58–65 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Accipiter_nisus_male.jpg?width=400"
+  },
+  {
+    "id": "buzzard",
+    "namePl": "Myszołów",
+    "nameEnglish": "Common Buzzard",
+    "description": "Most common Polish raptor, often seen soaring on thermals with mewing calls.",
+    "habitat": "Farmland, woodland edges, and wetlands",
+    "size": "113–128 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common_Buzzard_(Buteo_buteo)_1.jpg?width=400"
+  },
+  {
+    "id": "hobby",
+    "namePl": "Pustułka",
+    "nameEnglish": "Eurasian Hobby",
+    "description": "Sleek falcon with scythe-like wings. Catches dragonflies and swallows on the wing.",
+    "habitat": "Open country near wetlands and heath",
+    "size": "70–92 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Falco_subbuteo_1.jpg?width=400"
+  },
+  {
+    "id": "red-kite",
+    "namePl": "Kania",
+    "nameEnglish": "Red Kite",
+    "description": "Elegant raptor with rufous plumage and deeply forked tail. Increasing in western Poland.",
+    "habitat": "Open farmland, woodland edges, and river valleys",
+    "size": "145–165 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Milvus_milvus_1.jpg?width=400"
+  },
+  {
+    "id": "white-tailed-eagle",
+    "namePl": "Bielik",
+    "nameEnglish": "White-tailed Eagle",
+    "description": "Poland's largest bird of prey with a white tail as an adult. Nests near large lakes and rivers.",
+    "habitat": "Large lakes, rivers, and fish-rich wetlands",
+    "size": "190–240 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/White-tailed_eagle_(Haliaeetus_albicilla).jpg?width=400"
+  },
+  {
+    "id": "lesser-spotted-eagle",
+    "namePl": "Orlik krzykliwy",
+    "nameEnglish": "Lesser Spotted Eagle",
+    "description": "Medium-sized eagle breeding in eastern Polish forests. Known for its piercing call.",
+    "habitat": "Mature forest near wet meadows",
+    "size": "146–168 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser_spotted_eagle_(Clanga_pomarina).jpg?width=400"
+  },
+  {
+    "id": "honey-buzzard",
+    "namePl": "Trzmielojad",
+    "nameEnglish": "European Honey Buzzard",
+    "description": "Long-tailed raptor that feeds mainly on wasp and bee larvae. Secretive in breeding season.",
+    "habitat": "Deciduous and mixed forest",
+    "size": "135–150 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/European_honey_buzzard_(Pernis_apivorus).jpg?width=400"
+  },
+  {
+    "id": "kestrel",
+    "namePl": "Pustułka zwyczajna",
+    "nameEnglish": "Common Kestrel",
+    "description": "Small falcon that hovers while hunting voles along roadsides and meadows.",
+    "habitat": "Open farmland, grassland, and urban edges",
+    "size": "65–82 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common_kestrel_(Falco_tinnunculus)_male.jpg?width=400"
+  },
+  {
+    "id": "peregrine",
+    "namePl": "Sokół wędrowny",
+    "nameEnglish": "Peregrine Falcon",
+    "description": "Fastest bird in the world, nesting on cliffs and increasingly on city buildings.",
+    "habitat": "Cliffs, wetlands, and urban structures",
+    "size": "95–115 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Falco_peregrinus_-_Nova_Scotia%2C_Canada_-_adult_(cropped).jpg?width=400"
+  },
+  {
+    "id": "roller",
+    "namePl": "Kraska",
+    "nameEnglish": "European Roller",
+    "description": "Stunning blue and turquoise bird that rolls in display flight. Rare but regular in eastern Poland.",
+    "habitat": "Open oak woodland and farmland with old trees",
+    "size": "66–73 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/European_roller_(Coracias_garrulus).jpg?width=400"
+  },
+  {
+    "id": "bee-eater",
+    "namePl": "Żołna",
+    "nameEnglish": "European Bee-eater",
+    "description": "Rainbow-coloured colonial bird that catches insects in flight. Breeds in sandy banks.",
+    "habitat": "Open country with sandy cliffs and pastures",
+    "size": "36–40 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/European_bee-eater_(Merops_apiaster).jpg?width=400"
+  },
+  {
+    "id": "hoopoe",
+    "namePl": "Dudek",
+    "nameEnglish": "Eurasian Hoopoe",
+    "description": "Unmistakable crested bird with barred wings and a long curved bill. Undulating flight.",
+    "habitat": "Open woodland, orchards, and parkland",
+    "size": "44–48 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Upupa_epops_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "jackdaw",
+    "namePl": "Kawka",
+    "nameEnglish": "Western Jackdaw",
+    "description": "Small black corvid with a grey nape. Nests in chimneys, towers, and tree holes.",
+    "habitat": "Towns, farmland, and open woodland",
+    "size": "70–75 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Coloeus_monedula_-Ham_Common-8.jpg?width=400"
+  },
+  {
+    "id": "rock-pigeon",
+    "namePl": "Gołąb skalny",
+    "nameEnglish": "Rock Pigeon",
+    "description": "Ancestor of the domestic pigeon. Common in cities with varied plumage colours.",
+    "habitat": "Urban areas, cliffs, and bridges",
+    "size": "62–68 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Pigeon_(Columba_livia)_in_Kolkata_I_IMG_8763.jpg?width=400"
+  },
+  {
+    "id": "wood-pigeon",
+    "namePl": "Grzywacz",
+    "nameEnglish": "Common Wood Pigeon",
+    "description": "Large pigeon with a white neck patch and pink breast. Claps wings loudly on take-off.",
+    "habitat": "Woodland, farmland, parks, and gardens",
+    "size": "68–80 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Columba_palumbus_-England-8.jpg?width=400"
+  },
+  {
+    "id": "stock-dove",
+    "namePl": "Siniak",
+    "nameEnglish": "Stock Dove",
+    "description": "Small blue-grey pigeon without a white neck patch. Nests in tree holes and old buildings.",
+    "habitat": "Woodland, parks, and farmland with old trees",
+    "size": "60–65 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stock_Dove_(Columba_oenas).jpg?width=400"
+  },
+  {
+    "id": "quail",
+    "namePl": "Przepiórka",
+    "nameEnglish": "Common Quail",
+    "description": "Tiny, secretive gamebird heard more than seen with its rhythmic \"wet-my-lips\" call.",
+    "habitat": "Meadows, cereal fields, and grassland",
+    "size": "32–35 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Coturnix_coturnix_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "grey-partridge",
+    "namePl": "Kuropatwa",
+    "nameEnglish": "Grey Partridge",
+    "description": "Round, brown gamebird of open farmland with an orange face and grey chest.",
+    "habitat": "Farmland, hedgerows, and open fields",
+    "size": "45–48 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Perdix_perdix_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "pheasant",
+    "namePl": "Bażant",
+    "nameEnglish": "Common Pheasant",
+    "description": "Introduced gamebird; males are colourful with long tail. Common in rural Poland.",
+    "habitat": "Farmland, woodland edges, and scrub",
+    "size": "70–90 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phasianus_colchicus_2_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "moorhen",
+    "namePl": "Kokoszka",
+    "nameEnglish": "Common Moorhen",
+    "description": "Dark waterbird with a red bill and white undertail. Swims and walks on floating vegetation.",
+    "habitat": "Ponds, lakes, marshes, and slow rivers",
+    "size": "50–58 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common_Moorhen_(Gallinula_chloropus).jpg?width=400"
+  },
+  {
+    "id": "coot",
+    "namePl": "Łyska",
+    "nameEnglish": "Eurasian Coot",
+    "description": "All-black waterbird with a white bill and frontal shield. Aggressive on territory.",
+    "habitat": "Lakes, ponds, and slow rivers",
+    "size": "70–80 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common_Coot_(Fulica_atra).jpg?width=400"
+  },
+  {
+    "id": "marsh-harrier",
+    "namePl": "Błotniak",
+    "nameEnglish": "Western Marsh Harrier",
+    "description": "Large harrier gliding low over reedbeds. Males grey, females and juveniles brown.",
+    "habitat": "Reedbeds, marshes, and wet meadows",
+    "size": "115–130 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Western_Marsh_Harrier_(Circus_aeruginosus)_male.jpg?width=400"
+  },
+  {
+    "id": "hen-harrier",
+    "namePl": "Kaniuk",
+    "nameEnglish": "Hen Harrier",
+    "description": "Slim harrier of open country. Males pale grey; females brown with barred tail.",
+    "habitat": "Marshes, meadows, and moorland",
+    "size": "97–118 cm wingspan",
+    "presencePeriod": "migration",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Circus_cyaneus_male.jpg?width=400"
+  },
+  {
+    "id": "marsh-tit",
+    "namePl": "Sikora uboga",
+    "nameEnglish": "Marsh Tit",
+    "description": "Small black-capped tit with a glossy cap and pale wing panel. Stores seeds in bark crevices.",
+    "habitat": "Deciduous woodland and wet scrub",
+    "size": "19–22 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Poecile_palustris_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "nuthatch",
+    "namePl": "Kowalik",
+    "nameEnglish": "Eurasian Nuthatch",
+    "description": "Blue-grey bird that climbs down tree trunks head-first. Visits feeders in winter.",
+    "habitat": "Deciduous and mixed woodland, parks",
+    "size": "22–27 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sitta_europaea_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "goldcrest",
+    "namePl": "Mysikrólik",
+    "nameEnglish": "Goldcrest",
+    "description": "Europe's smallest bird with a golden crown stripe. Constantly flits through conifer branches.",
+    "habitat": "Coniferous and mixed woodland",
+    "size": "14–16 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Regulus_regulus_-_UK.jpg?width=400"
+  },
+  {
+    "id": "long-tailed-tit",
+    "namePl": "Raniuszek",
+    "nameEnglish": "Long-tailed Tit",
+    "description": "Tiny pink, black, and white bird with an absurdly long tail. Travels in family flocks.",
+    "habitat": "Woodland, scrub, and gardens",
+    "size": "16–19 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aegithalos_caudatus_1_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "treecreeper",
+    "namePl": "Pełzacz",
+    "nameEnglish": "Eurasian Treecreeper",
+    "description": "Tiny brown bird spiralling up tree trunks like a mouse. Camouflaged against bark.",
+    "habitat": "Woodland, parks, and large gardens",
+    "size": "17–20 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Certhia_familiaris_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "bullfinch",
+    "namePl": "Gil",
+    "nameEnglish": "Eurasian Bullfinch",
+    "description": "Stocky finch; male has a rose-pink breast and black cap. Quiet and shy in winter.",
+    "habitat": "Woodland, orchards, and gardens",
+    "size": "22–26 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyrrhula_pyrrhula_male.jpg?width=400"
+  },
+  {
+    "id": "greenfinch",
+    "namePl": "Dzwoniec",
+    "nameEnglish": "European Greenfinch",
+    "description": "Yellow-green finch with a thick bill. Wheezing song from treetops and feeders.",
+    "habitat": "Woodland edges, parks, and gardens",
+    "size": "25–30 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chloris_chloris_-_European_Greenfinch.jpg?width=400"
+  },
+  {
+    "id": "goldfinch",
+    "namePl": "Czyż",
+    "nameEnglish": "European Goldfinch",
+    "description": "Colourful finch with red face, black-and-yellow wings. Feeds on thistle and teasel seeds.",
+    "habitat": "Open country, gardens, and rough ground",
+    "size": "20–25 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carduelis_carduelis_1_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "linnet",
+    "namePl": "Czyżyk",
+    "nameEnglish": "Common Linnet",
+    "description": "Small finch of open country; males have a red breast in breeding season.",
+    "habitat": "Heathland, farmland, and scrub",
+    "size": "21–25 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Linaria_cannabina_male.jpg?width=400"
+  },
+  {
+    "id": "hawfinch",
+    "namePl": "Grubodziób",
+    "nameEnglish": "Hawfinch",
+    "description": "Large, powerful finch with a massive bill for cracking cherry stones.",
+    "habitat": "Deciduous woodland, parks, and orchards",
+    "size": "29–33 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Coccothraustes_coccothraustes_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "siskin",
+    "namePl": "Czyż sosnowy",
+    "nameEnglish": "Eurasian Siskin",
+    "description": "Small streaky finch with yellow wing bars. Often feeds upside down on alder cones.",
+    "habitat": "Coniferous woodland and alder trees",
+    "size": "20–23 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carduelis_spinus_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "crossbill",
+    "namePl": "Krzyżak",
+    "nameEnglish": "Common Crossbill",
+    "description": "Finch with crossed mandibles for extracting seeds from pine cones.",
+    "habitat": "Coniferous forest",
+    "size": "27–30 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Loxia_curvirostra_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "yellowhammer",
+    "namePl": "Trznadel",
+    "nameEnglish": "Yellowhammer",
+    "description": "Bright yellow farmland bird with a chestnut rump. Sings \"a little bit of bread and no cheese\".",
+    "habitat": "Farmland, hedgerows, and scrub",
+    "size": "23–29 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emberiza_citrinella_male.jpg?width=400"
+  },
+  {
+    "id": "reed-bunting",
+    "namePl": "Potrzos",
+    "nameEnglish": "Reed Bunting",
+    "description": "Streaky bunting of wetlands; males have black head and white collar in summer.",
+    "habitat": "Reedbeds, marshes, and wet scrub",
+    "size": "23–25 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emberiza_schoeniclus_male.jpg?width=400"
+  },
+  {
+    "id": "skylark",
+    "namePl": "Skowronek",
+    "nameEnglish": "Eurasian Skylark",
+    "description": "Plain brown bird that sings in long hovering display flights over fields.",
+    "habitat": "Open farmland and grassland",
+    "size": "30–36 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alauda_arvensis_2_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "crested-lark",
+    "namePl": "Dziewciarek",
+    "nameEnglish": "Crested Lark",
+    "description": "Ground-dwelling lark with a short crest, found on bare fields and sandy areas.",
+    "habitat": "Open farmland, airfields, and sandy ground",
+    "size": "30–35 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Galerida_cristata_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "sand-martin",
+    "namePl": "Brzegówka",
+    "nameEnglish": "Sand Martin",
+    "description": "Small brown swallow nesting in colonies on sandy riverbanks and gravel pits.",
+    "habitat": "Rivers, lakes, and sandy cliffs",
+    "size": "27–30 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Riparia_riparia_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "house-martin",
+    "namePl": "Jaskółka obrożna",
+    "nameEnglish": "Common House Martin",
+    "description": "Blue-black swallow with white rump, building mud nests under eaves.",
+    "habitat": "Towns, villages, and near water",
+    "size": "32–34 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Delichon_urbicum_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "cuckoo",
+    "namePl": "Kukułka",
+    "nameEnglish": "Common Cuckoo",
+    "description": "Famous brood parasite whose \"cuck-oo\" call marks the arrival of spring.",
+    "habitat": "Woodland, scrub, and open country",
+    "size": "55–60 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cuculus_canorus_vogelartinfo_chris_romeiks_CHR0491.jpg?width=400"
+  },
+  {
+    "id": "tawny-owl",
+    "namePl": "Puszczyk",
+    "nameEnglish": "Tawny Owl",
+    "description": "Classic \"twit-twoo\" owl of woodlands. Strictly nocturnal and highly territorial.",
+    "habitat": "Deciduous and mixed woodland, parks",
+    "size": "81–96 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Strix_aluco_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "little-owl",
+    "namePl": "Pójdźka",
+    "nameEnglish": "Little Owl",
+    "description": "Small, fierce owl often seen perched on posts in daylight in open country.",
+    "habitat": "Farmland, orchards, and open woodland",
+    "size": "52–58 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Athene_noctua_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "long-eared-owl",
+    "namePl": "Uszata",
+    "nameEnglish": "Long-eared Owl",
+    "description": "Slender owl with prominent ear tufts. Roosts communally in dense conifers in winter.",
+    "habitat": "Woodland, parks, and scrub",
+    "size": "90–100 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asio_otus_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "short-eared-owl",
+    "namePl": "Uszatka",
+    "nameEnglish": "Short-eared Owl",
+    "description": "Day-flying owl of open country with buoyant, moth-like flight over meadows.",
+    "habitat": "Marshes, meadows, and open farmland",
+    "size": "85–103 cm wingspan",
+    "presencePeriod": "migration",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asio_flammeus_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "barn-owl",
+    "namePl": "Płomykówka",
+    "nameEnglish": "Barn Owl",
+    "description": "Pale, heart-faced owl with silent flight. Nests in old barns and ruins.",
+    "habitat": "Farmland, grassland, and old buildings",
+    "size": "80–95 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tyto_alba_close_up.jpg?width=400"
+  },
+  {
+    "id": "kingfisher",
+    "namePl": "Zimorodek",
+    "nameEnglish": "Common Kingfisher",
+    "description": "Brilliant blue-and-orange jewel of rivers. Dives for small fish from perches.",
+    "habitat": "Slow rivers, streams, and fish ponds",
+    "size": "25–29 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alcedo_atthis_-_Common_Kingfisher.jpg?width=400"
+  },
+  {
+    "id": "grey-heron",
+    "namePl": "Czapla siwa",
+    "nameEnglish": "Grey Heron",
+    "description": "Large, statuesque heron standing motionless at water edges before striking at fish.",
+    "habitat": "Lakes, rivers, marshes, and fish ponds",
+    "size": "155–175 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ardea_cinerea_-_Pak_Thale.jpg?width=400"
+  },
+  {
+    "id": "mute-swan",
+    "namePl": "Łabędź niemy",
+    "nameEnglish": "Mute Swan",
+    "description": "Elegant white swan with an orange bill and black knob. Common on Polish lakes.",
+    "habitat": "Lakes, rivers, and park ponds",
+    "size": "200–240 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cygnus_olor_1.jpg?width=400"
+  },
+  {
+    "id": "mallard",
+    "namePl": "Krzyżówka",
+    "nameEnglish": "Mallard",
+    "description": "Most familiar duck; male has green head, female is mottled brown.",
+    "habitat": "Lakes, rivers, ponds, and urban parks",
+    "size": "75–100 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mallard_(Anas_platyrhynchos)_male.jpg?width=400"
+  },
+  {
+    "id": "teal",
+    "namePl": "Cyranka",
+    "nameEnglish": "Eurasian Teal",
+    "description": "Smallest common dabbling duck with a green wing patch and fast, twisting flight.",
+    "habitat": "Shallow wetlands, marshes, and lakes",
+    "size": "53–59 cm wingspan",
+    "presencePeriod": "migration",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anas_crecca_drake_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "wigeon",
+    "namePl": "Świstun",
+    "nameEnglish": "Eurasian Wigeon",
+    "description": "Male has a chestnut head and cream forehead. Whistles on winter wetlands.",
+    "habitat": "Lakes, estuaries, and wet meadows",
+    "size": "75–86 cm wingspan",
+    "presencePeriod": "migration",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mareca_penelope_drake_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "pochard",
+    "namePl": "Mergo",
+    "nameEnglish": "Common Pochard",
+    "description": "Diving duck; male has a red head and grey body. Forms large flocks in winter.",
+    "habitat": "Lakes and large ponds",
+    "size": "72–82 cm wingspan",
+    "presencePeriod": "migration",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aythya_ferina_male_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "tufted-duck",
+    "namePl": "Czubarka",
+    "nameEnglish": "Tufted Duck",
+    "description": "Black-and-white diving duck with a drooping crest. Very common on Polish lakes.",
+    "habitat": "Lakes, reservoirs, and large ponds",
+    "size": "65–72 cm wingspan",
+    "presencePeriod": "migration",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tufted_Duck_(Aythya_fuligula)_male.jpg?width=400"
+  },
+  {
+    "id": "lapwing",
+    "namePl": "Czajka",
+    "nameEnglish": "Northern Lapwing",
+    "description": "Green-backed plover with a crest and peewit call. Classic bird of wet meadows.",
+    "habitat": "Wet meadows, farmland, and marshes",
+    "size": "67–87 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vanellus_vanellus_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "snipe",
+    "namePl": "Bekas",
+    "nameEnglish": "Common Snipe",
+    "description": "Cryptic wader with a long bill, flushed from marshes with a zigzag escape flight.",
+    "habitat": "Marshes, wet meadows, and bogs",
+    "size": "44–47 cm wingspan",
+    "presencePeriod": "migration",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gallinago_gallinago_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "woodcock",
+    "namePl": "Słonka",
+    "nameEnglish": "Eurasian Woodcock",
+    "description": "Plump, long-billed wader of woodland at dusk. Performs roding display flights in spring.",
+    "habitat": "Deciduous woodland and damp forest",
+    "size": "54–58 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scolopax_rusticola_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "black-headed-gull",
+    "namePl": "Mewa śmieszka",
+    "nameEnglish": "Black-headed Gull",
+    "description": "Small gull with a dark brown (not black) hood in summer. Ubiquitous inland.",
+    "habitat": "Lakes, rivers, farmland, and towns",
+    "size": "94–105 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chroicocephalus_ridibundus_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "common-tern",
+    "namePl": "Rybitwa rzeczna",
+    "nameEnglish": "Common Tern",
+    "description": "Graceful seabird-like tern with a red bill and black cap. Dives for fish over water.",
+    "habitat": "Lakes, rivers, and gravel islands",
+    "size": "77–98 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sterna_hirundo_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "great-crested-grebe",
+    "namePl": "Perkoz dwuczuby",
+    "nameEnglish": "Great Crested Grebe",
+    "description": "Elegant waterbird with ornate head plumes in spring. Famous courtship dance.",
+    "habitat": "Lakes, reservoirs, and large ponds",
+    "size": "59–73 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Podiceps_cristatus_1_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "cormorant",
+    "namePl": "Kormoran",
+    "nameEnglish": "Great Cormorant",
+    "description": "Large dark waterbird that dries its wings spread on rocks and trees.",
+    "habitat": "Lakes, rivers, and fish-rich water",
+    "size": "121–149 cm wingspan",
+    "presencePeriod": "year-round",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phalacrocorax_carbo_(Marek_Szczepanek).jpg?width=400"
+  },
+  {
+    "id": "corncrake",
+    "namePl": "Kwaterka",
+    "nameEnglish": "Corn Crake",
+    "description": "Elusive meadow bird with a rasping crex-crex call. Nests in tall hay meadows.",
+    "habitat": "Meadows, hay fields, and wet grassland",
+    "size": "46–53 cm wingspan",
+    "presencePeriod": "breeding",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Crex_crex_(Marek_Szczepanek).jpg?width=400"
+  }
+]
