@@ -12,12 +12,16 @@ A simple ornithology web app for browsing the 100 most common bird species found
 - **PL/EN toggle** — switch species names between Polish and English; all other text stays in English
 - **Remote images only** — bird photos load from open-source Wikimedia Commons URLs; no local image assets
 
+
+
 ## Tech stack
 
 - React 19 + TypeScript
 - Vite
 - CSS (no UI framework)
 - `localStorage` for sightings and language preference
+
+
 
 ## Getting started
 
@@ -36,6 +40,8 @@ npm run preview  # preview the production build
 npm run lint     # run Oxlint
 ```
 
+
+
 ## Project structure
 
 ```
@@ -50,18 +56,22 @@ scripts/
 └── generate-birds.mjs  # Builds and validates birds.json
 ```
 
+
+
 ## Data model
 
 Each bird entry includes:
 
-| Field | Description |
-|---|---|
-| `namePl` | Polish common name |
-| `nameEnglish` | English common name |
-| `description` | English species description |
-| `habitat` | English habitat summary |
-| `size` | Typical size (e.g. wingspan) |
+
+| Field            | Description                              |
+| ---------------- | ---------------------------------------- |
+| `namePl`         | Polish common name                       |
+| `nameEnglish`    | English common name                      |
+| `description`    | English species description              |
+| `habitat`        | English habitat summary                  |
+| `size`           | Typical size (e.g. wingspan)             |
 | `presencePeriod` | `year-round`, `breeding`, or `migration` |
-| `imageUrl` | Remote Wikimedia Commons URL |
+| `imageUrl`       | Remote Wikimedia Commons URL             |
+
 
 Sightings are stored under the key `polish-birds-sightings`; language preference under `polish-birds-language`.
